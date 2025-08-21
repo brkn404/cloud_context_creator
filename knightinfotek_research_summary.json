@@ -1,0 +1,35 @@
+{
+  "total_research": 3,
+  "research_topics": [
+    {
+      "topic": "zero-day vulnerability management",
+      "topic_type": "cybersecurity",
+      "timestamp": 1755799799,
+      "context_length": 3150,
+      "prompt_length": 4353,
+      "technical_depth": true
+    },
+    {
+      "topic": "adversarial machine learning attacks",
+      "topic_type": "cybersecurity",
+      "timestamp": 1755799799,
+      "context_length": 3165,
+      "prompt_length": 4371,
+      "technical_depth": true
+    },
+    {
+      "topic": "microservices security architecture",
+      "topic_type": "cybersecurity",
+      "timestamp": 1755799799,
+      "context_length": 3160,
+      "prompt_length": 4365,
+      "technical_depth": true
+    }
+  ],
+  "topic_type_distribution": {
+    "cybersecurity": 3
+  },
+  "technical_depth_count": 3,
+  "average_context_length": 3158.3333333333335,
+  "average_prompt_length": 4363.0
+}

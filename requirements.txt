@@ -1,0 +1,10 @@
+# Abacus Functionality Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core dependencies
+python-dotenv>=0.19.0
+requests>=2.25.0
+
+# Optional: For enhanced functionality
+# rich>=10.0.0  # For better console output
+# asyncio       # Built-in Python module
